@@ -28,5 +28,5 @@ Answers to the theory questions (activation functions, computer vision tasks): [
 
 ## Credits
 - Course material and original notebooks: Dr. Rajendra Kachhwaha, JIET Jodhpur
-- Dataset: Iris flower dataset (R. A. Fisher, 1936)
+- Dataset: Iris flower dataset (R.A. Fisher, 1936)
 - Fixes, experiments and answers: Akshit Dadhich
